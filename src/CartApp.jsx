@@ -15,7 +15,7 @@ export const CartApp = () => {
                         <Routes>
                             <Route path="/products" element={<ProductsPage />}></Route>
                             <Route path="/my-cart" element={<CartPage />}></Route>
-                            <Route path="/*" element={<Navigate to={'/'} />}></Route>
+                            <Route path="/*" element={<Navigate to={'/products'} />}></Route>
                         </Routes>
                     </div>
                 </CartProvider>
