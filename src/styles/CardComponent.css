@@ -1,0 +1,62 @@
+.card {
+    display: flex;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    flex-direction: row;
+    align-items: center;
+}
+
+.card-img {
+    width: 100px;
+    /* height: 100px; */
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.card-content {
+    flex-direction: 1;
+}
+
+.card-title {
+    margin: 0;
+}
+
+.card-description {
+    margin: 0 0 10px 0;
+}
+
+.card-price {
+    margin: 0;
+    font-weight: bold;
+}
+
+.add-button {
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    background-color: rgb(0, 110, 0);
+    color: white;
+    cursor: pointer;
+    transition: 0.5s all ease;
+}
+
+.add-button:hover {
+    background-color: rgb(0, 150, 0);
+}
+
+.remove-button {
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    background-color: rgb(190, 0, 0);
+    color: white;
+    cursor: pointer;
+    transition: 0.5s all ease;
+}
+
+.remove-button:hover {
+    background-color: rgb(240, 0, 0);
+}
